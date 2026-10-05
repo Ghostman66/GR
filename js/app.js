@@ -14,7 +14,7 @@
  * preserve the current production behavior and dependency order.
  */
 
-import './cache.js';
+// import './cache.js';
 import {queryOverpass} from './servicios.js';
 import {diverseRoutes,hasRouteBacktrack,calculateEfforts} from './esfuerzos.js';
 import {reportDeadline,reportRouteSnapshot,waitForLayerTiles,loadReportImage,captureReportRaster} from './reporte.js';
